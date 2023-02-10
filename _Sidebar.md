@@ -1,7 +1,7 @@
 <ul>
   <li>Week 1
     <ul>
-      <li>[Concept]</li>
+      <li>[Concept]()</li>
       <li>Sub-page two</li>
     </ul>
 </li>
@@ -11,3 +11,4 @@
 ul {
 list-style-type:none;
 }
+</style>
