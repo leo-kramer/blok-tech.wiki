@@ -1,8 +1,13 @@
 <ul>
   <li>Week 1
     <ul>
-      <li>Sub-page</li>
+      <li>[Concept]</li>
       <li>Sub-page two</li>
     </ul>
 </li>
 </ul>
+
+<style>
+ul {
+list-style-type:none;
+}
