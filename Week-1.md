@@ -1,10 +1,13 @@
-# Week 1
+# Table of Contents
+[Project Tech](#project-tech)
 
-## Table of Contents
+[Backend Development](#backend-development)
 
-## Project Tech
+[Frontend Development](#frontend-development)
 
-### Concept
+# Project Tech
+
+## Concept
 Bij de les van Project Tech heb ik de volgende brainstorm gedaan om op mijn concept te komen:
 (foto)
 Het idee van een brief in de fles doen leek me heel aantrekkelijk. Het is niet alleen een idee die ik zelf niet vaak ben tegengekomen, maar ik denk dat een applicatie die personen matched op basis van een willekeurig proces ook heel interessant kan werken.
@@ -12,7 +15,7 @@ Hier zijn nog wat schetsen om te illustreren hoe ik het concept voor me zie na m
 
 In hoofdstuk Technical Research(link) ga ik nogmaals nog maar concept kijken en aanpassen waar nodig, dus enige aanpassingen aan dit totaal concept zullen daar te vinden zijn.
 
-### Job Stories
+## Job Stories
 Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en (mogelijk) andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories.
 (job stories)
 Uit al deze job stories heb ik besloten te gaan focussen op de volgende:
@@ -24,17 +27,23 @@ Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue work
 Methods that can be used for research:
 * https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
 
-### Requirement List
-(tabel voor MoSCoW methode)
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+## Requirement List
+| Requirements | MoSCoW |
+| ------------- |:-------------:|
+| De gebruiker moet een brief kunnen schrijven. | M |
+| De gebruiker moet de tekst van hun brief kunnen stijlen. | C |
+| De gebruiker moet de optie krijgen of de brief anoniem of publiek verstuurd kan worden. | M |
+| De gebruiker moet zelf kunnen beslissen wat voor naam ze onder de brief zetten als ze die niet anoniem willen delen. | S |
+| De gebruiker moet hun eigen foto’s kunnen toevoegen aan de fles. | C |
+| De gebruiker moet zijn voortgang van de brief kunnen opslaan zodat die het later kan voortzetten. | M |
+| De gebruiker moet kunnen werken aan verschillende brieven tegelijkertijd. | M |
+| De gebruiker moet kunnen kiezen welke regio die hun brief naartoe zou willen sturen. | S |
+| De gebruiker moet de mogelijkheid kunnen hebben om hun brief publiek te posten. | C |
+| De gebruiker moet kunnen zien wie allemaal hun brief heeft gelezen en hun reacties daarop als ze die publiek gedeeld hebben. | C |
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/requirement-list
-* https://en.wikipedia.org/wiki/MoSCoW_method
+## Technical Research
 
-### Technical Research
-
-#### Target Audience
+### Target Audience
 De doelgroep waarop ik vooral bij wil focussen zijn mensen die 
 Think about your target audience. It always helps to have one core audience you will be designing for. For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc. 
 
@@ -48,7 +57,7 @@ Methods that can be used for research:
 * https://cmdmethods.nl/cards/field/interview
 * https://cmdmethods.nl/cards/field/focus-group
 
-#### Concept
+### Concept
 Write about your ideas and concepts you have come up with for the matching application.
 
 - Did you look at other matching applications for ideas?
@@ -62,13 +71,13 @@ Methods that can be used for research:
 * https://cmdmethods.nl/cards/workshop/ideation
 
 
-## Backend Development
+# Backend Development
 
-### Package Research
+## Package Research
 
-## Frontend Development
+# Frontend Development
 
-### Progressive Enhancement Research
+## Progressive Enhancement Research
 
 Explain in your own words what a progressive enhancement is. Then document the research you did on your progressive enhancement feature. 
 
