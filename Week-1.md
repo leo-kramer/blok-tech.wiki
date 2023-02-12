@@ -67,7 +67,7 @@ De _Bottled_ app heeft eigenlijk hetzelfde concept als die van mij. Hieruit kan 
 -	Je kan ook elke dag publiek iets posten, dit zijn eilanden en deze eilanden kunnen of helemaal publiek zijn, of je kan een privé eiland maken met vrienden binnen de app.
 -	De app limiteert hoeveel brieven je kan versturen: ze kunnen of gevonden in schatkisten die elk uur open gemaakt kunnen worden.
 
-<img src="img/Bottled.jpg" width="500px" alt="Screenshots van de Bottled app">
+<img src="img/Bottled.jpg" width="700px" alt="Screenshots van de Bottled app">
 
 #### Slowly
 De _Slowly_ app is meer gefocust op het concept van pen pal, oftewel brieven heen en weer sturen naar elkaar om daaruit een vriendschap te vormen. De app bevat de volgende functionaliteiten:
@@ -77,7 +77,7 @@ De _Slowly_ app is meer gefocust op het concept van pen pal, oftewel brieven hee
 -	Zodra je een brief hebt verstuurd naar iemand of eentje heb binnengekregen word je vrienden met deze persoon. Daarna heb je dus de optie om meer brieven te sturen.
 -	Als een brief in jouw postbus binnenkomt moet je wachten voordat je brief kan lezen. De wachttijd is afhankelijk van de afstand tussen de twee personen die een correspondentie hebben. Dit doen ze om te zorgen dat het brief contact van een pen pal de zelfde waarde heeft als dat het vroeger was (je moest echt wel iets schrijven in die brief, want daarna was het gewoon wachten voor een antwoord).
 
-<img src="img/Slowly.jpg" width="500px" alt="Screenshots van de Slowly app">
+<img src="img/Slowly.jpg" width="700px" alt="Screenshots van de Slowly app">
 
 #### Daily Postcard
 De _Daily Postcard_ app is een soort combinatie tussen _Bottled_ en _Slowly_. Deze app gebruikt het idee van ansichtkaarten, kleine brieven die een duif stuurt naar meerdere personen (hoe precies het selectie gedaan wordt en hoeveel mensen de brief tegenkomen is niet duidelijk). De app gebruikt ook de eiland setting net zoals bij _Bottled_. De app heeft de volgende functies:
@@ -86,7 +86,7 @@ De _Daily Postcard_ app is een soort combinatie tussen _Bottled_ en _Slowly_. De
 -	In je brievenbus krijg je antwoorden binnen van je ansichtkaart of ansichtkaarten die zij zelf hebben verstuurd. Hierop kan je antwoorden met een ansichtkaart (als vervanging van gewoon een bericht sturen naar de persoon).
 -	Er is ook een publieke plek om te posten, alleen in plaats van ansichtkaarten zijn dit foto’s.
 
-<img src="img/Daily-Postcard.jpg" width="500px" alt="Screenshots van de Daily Postcard app">
+<img src="img/Daily-Postcard.jpg" width="700px" alt="Screenshots van de Daily Postcard app">
 
 #### Conclusion
 Vooral de apps waar ik de meeste inspiratie uit krijg is ¬_Bottled_ en _Slowly_. Wat ik fijn vind aan _Slowly_ is het dat het meer gefocust op om lange term vrienden te kunnen vinden. Ook doordat het brief concept door de hele communicatie tussen matches doorgaat moedigt het gebruikers aan om echt zinvolle berichten naar elkaar te gaan sturen. Wat wel een nadeel is van _Slowly_ is dat het voor nieuwe gebruikers net wat te sloom gaat (in tegendeel door _Bottled_ waarbij je al heel snel te veel brieven in één keer krijgt waardoor het iets meer als een _Tinder_ begint aan te voelen).
