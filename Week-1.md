@@ -90,15 +90,20 @@ De _Daily Postcard_ app is een soort combinatie tussen _Bottled_ en _Slowly_. De
 
 #### Conclusion
 Vooral de apps waar ik de meeste inspiratie uit krijg is ¬_Bottled_ en _Slowly_. Wat ik fijn vind aan _Slowly_ is het dat het meer gefocust op om lange term vrienden te kunnen vinden. Ook doordat het brief concept door de hele communicatie tussen matches doorgaat moedigt het gebruikers aan om echt zinvolle berichten naar elkaar te gaan sturen. Wat wel een nadeel is van _Slowly_ is dat het voor nieuwe gebruikers net wat te sloom gaat (in tegendeel door _Bottled_ waarbij je al heel snel te veel brieven in één keer krijgt waardoor het iets meer als een _Tinder_ begint aan te voelen).
+
 _Bottled_ heeft ook een meer publiekere plek om brieven te posten (met hun eilanden). Dit had ik al soort van in gedachten, maar het thema van verschillende eilanden hebben is een hele goede toepassingen daarbij. Zo kan de gebruiker ook kiezen wie allemaal hun brieven mogen lezen (ook omdat de gebruiker elke 24uur pas iets kan plaatsen werkt het ook een soort publieke dagboek).
+
 Allebei de apps gebruiken verschillende instellingen die de gebruiker kan invoeren om voor hun een betere selectie te maken naar wie ze precies zoeken voor contact. Hierbij verhoog je de kans dat een match goed is. Dit ga ik zelf ook meenemen in mijn concept.
+
 Het idee van de postduif uit _Daily Postcard_ lijkt me ook heel goed passen bij de esthetiek van het concept.
+
 Al deze informatie ga ik meenemen in mijn totaalconcept zoals al te zien was bij het hoofdstuk [Concept](#concept).
 
 
 # Backend Development
 
 ## Package Research
+
 
 # Frontend Development
 
