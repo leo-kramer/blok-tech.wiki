@@ -9,11 +9,19 @@
 
 ## Concept
 Bij de les van Project Tech heb ik de volgende brainstorm gedaan om op mijn concept te komen:
-(foto)
-Het idee van een brief in de fles doen leek me heel aantrekkelijk. Het is niet alleen een idee die ik zelf niet vaak ben tegengekomen, maar ik denk dat een applicatie die personen matched op basis van een willekeurig proces ook heel interessant kan werken.
-Hier zijn nog wat schetsen om te illustreren hoe ik het concept voor me zie na mijn brainstorm:
 
-In hoofdstuk Technical Research(link) ga ik nogmaals nog maar concept kijken en aanpassen waar nodig, dus enige aanpassingen aan dit totaal concept zullen daar te vinden zijn.
+<img src="img/Brainstorm.jpg" width="300px" alt="Een brainstorm naar een concept toe">
+
+Het idee van een brief in de fles doen leek me heel aantrekkelijk. Het is niet alleen een idee die ik zelf niet vaak ben tegengekomen, maar ik denk dat een applicatie die personen matched op basis van een willekeurig proces ook heel interessant kan werken.
+
+Nadat ik een idee wat voor soort concept ik wou gaan vormen heb ik wat onderzoek gedaan achter het idee en de doelgroep waarvoor ik het zou maken. Hieruit heb ik nog wat schetsen gemaakt om het totaalconcept te illustreren:
+
+<img src="img/Totaalconcept.jpg" width="300px" alt="Illustraties die het totaalconcept uit beelden">
+
+Deze illustraties heb ik daarna concreter gemaakt m.b.v. wireframes:
+
+<img src="img/Wireframes.jpg" width="300px" alt="Wireframes van één functie in het totaalconcept">
+
 
 ## Job Stories
 Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en (mogelijk) andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories.
