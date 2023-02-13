@@ -14,9 +14,9 @@ Bij de les van Project Tech heb ik de volgende brainstorm gedaan om op mijn conc
 
 Het idee van een brief in de fles doen leek me heel aantrekkelijk. Het is niet alleen een idee die ik zelf niet vaak ben tegengekomen, maar ik denk dat een applicatie die personen matched op basis van een willekeurig proces ook heel interessant kan werken.
 
-Nadat ik een idee wat voor soort concept ik wou gaan vormen heb ik wat onderzoek gedaan achter het idee en de doelgroep waarvoor ik het zou maken. Hieruit heb ik nog wat schetsen gemaakt om het totaalconcept te illustreren:
+Nadat ik een idee had voor wat voor soort concept ik wou gaan vormen heb ik wat onderzoek gedaan achter het idee en de doelgroep waarvoor ik het zou maken. Hieruit heb ik nog wat schetsen gemaakt om het totaalconcept te illustreren:
 
-<img src="img/Totaalconcept.jpg" width="300px" alt="Illustraties die het totaalconcept uit beelden">
+<img src="img/Totaalconcept.jpg" width="450px" alt="Illustraties die het totaalconcept uit beelden">
 
 Deze illustraties heb ik daarna concreter gemaakt m.b.v. wireframes:
 
@@ -24,17 +24,18 @@ Deze illustraties heb ik daarna concreter gemaakt m.b.v. wireframes:
 
 
 ## Job Stories
-Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en (mogelijk) andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories.
+Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories.
 
 1.	Wanneer ik een fles in de oceaan wil gooien, wil ik het kunnen vullen met een brief, zodat ik een bericht kan versturen naar een onbekend persoon.
 2.	Wanneer ik een brief schrijf, wil ik zelf kunnen beslissen of die anoniem is of niet, zodat ik vrij kan zijn in mijn expressie in de brief.
 3.	Wanneer ik een brief schrijf, wil ik geen limiet hebben op de aantal karakters die ik moet schrijven, zodat ik vrij kan zijn in mijn expressie in de brief.
-4.	Wanneer ik zelf vind dat ik een hele goede brief heb geschreven, wil ik die graag publiek kunnen delen, zodat meerdere mensen de brief kunnen lezen.
-5.	Wanneer ik tijdens het schrijven van mijn brief weg moet gaan, wil ik daar later weer aan kunnen werken, zodat ik mijn brief niet helemaal opnieuw hoef te schrijven.
-6.	Wanneer ik mijn fles vul, wil ik ook foto’s relevant aan de brief erbij kunnen toevoegen, zodat ik bepaalde punten of herinneringen visueel kan omschrijven.
-7.	Wanneer ik een fles gevuld heb, wil ik zelf beslissen wanneer ik die ga weggooien, zodat ik me echt klaar voel om de brief te delen met iemand.
-8.	Wanneer ik een fles gevuld heb, wil ik zelf beslissen in welke regio ik die weg wil gooien, zodat ik mensen kan ontmoeten die minstens dezelfde taal als die van mij spreken.
-9.	Wanneer op iemands fles antwoord, wil ik dat de andere persoon moet wachten voordat hij de brief kan lezen, zodat het echt voelt dat de brief meerwaarde heeft waardoor ik juist meer wil gaan schrijven wanneer ik een brief verstuur.
+4.	Wanneer ik een brief schrijf, wil ik de tekst kunnen aanpassen zoals ik dat zou willen, zodat ik meer mogelijkheden heb om mijn woorden duidelijker over te laten komen.
+5.	Wanneer ik zelf vind dat ik een hele goede brief heb geschreven, wil ik die graag publiek kunnen delen, zodat meerdere mensen de brief kunnen lezen.
+6.	Wanneer ik tijdens het schrijven van mijn brief weg moet gaan, wil ik daar later weer aan kunnen werken, zodat ik mijn brief niet helemaal opnieuw hoef te schrijven.
+7.	Wanneer ik mijn fles vul, wil ik ook foto’s relevant aan de brief erbij kunnen toevoegen, zodat ik bepaalde punten of herinneringen visueel kan omschrijven.
+8.	Wanneer ik een fles gevuld heb, wil ik zelf beslissen wanneer ik die ga weggooien, zodat ik me echt klaar voel om de brief te delen met iemand.
+9.	Wanneer ik een fles gevuld heb, wil ik zelf beslissen in welke regio ik die weg wil gooien, zodat ik mensen kan ontmoeten die minstens dezelfde taal als die van mij spreken.
+10.	Wanneer ik op iemands fles antwoord, wil ik dat de andere persoon moet wachten voordat hij de brief kan lezen, zodat het echt voelt dat de brief meerwaarde heeft waardoor ik juist meer wil gaan schrijven wanneer ik een brief verstuur.
 
 De inspiratie voor bepaalde functies vanuit mijn [market onderzoek](#market) lopen als volgt:
 -	_Bottled:_ Brieven delen op een publiek platform.
@@ -45,7 +46,7 @@ De inspiratie voor bepaalde functies vanuit mijn [market onderzoek](#market) lop
 
 Uit al deze job stories heb ik besloten te gaan focussen op de volgende:
 
-> 2. Wanneer ik een brief schrijf, wil ik zelf kunnen beslissen of die anoniem is of niet, zodat ik vrij kan zijn in mijn expressie in de brief.
+> 4. Wanneer ik een brief schrijf, wil ik de tekst kunnen aanpassen zoals ik dat zou willen, zodat ik meer mogelijkheden heb om mijn woorden duidelijker over te laten komen.
 
 Een groot onderdeel van de functie is dat je de content moet maken die in de fles komt te zitten. Aangezien het concept zelf is gebaseerd op het idee van een brief in fles, zullen waarschijnlijk brieven de grote focus hierbij zijn. Voor die reden kies ik om dus vooral te focussen aan het schrijven van deze content. Ook denk ik dat het mooie uitdaging zou zijn om een soort tekst editor werkende te maken voor gebruikers.
 
@@ -71,15 +72,17 @@ Een groot onderdeel van de functie is dat je de content moet maken die in de fle
 ### Target Audience
 #### Reviews 
 Om al een beetje idee te krijgen van wat voor soort doelgroep relevant is aan het concept heb ik de reviews gepakt van drie verschillende apps: _Bottled, Slowly,_ en _Daily Postcard_. Hier zijn mijn vondsten:
--	De doelgroep zoekt om nieuwe mensen te leren kennen. Specifiek zoeken ze voor andere culturen (en daar dus veel variatie in).
+-	De doelgroep zoekt nieuwe mensen te leren kennen. Ze zoeken specifiek voor andere culturen (en daar variatie in).
 -	De doelgroep is vrij introvert, ze willen dus het liefst indirect het eerste bericht sturen en daarna het contact beginnen (je schrijft je bericht naar een onbekend persoon en gooit je gedachten eruit, vandaar kunnen mensen die dat lezen anderen vinden die ze leuk lijken om mee te praten).
 -	De doelgroep is dol op schrijven en wilt niet gelimiteerd zijn daarin. Foto’s en lange tekst vinden ze juist leuk.
 -	De doelgroep heeft veel geduld, ze vinden het belangrijker dat een correspondentie meerwaarde heeft dan dat het snel gaat.
 -	De doelgroep wilt gaat praten met personen met dezelfde soort interesses als hun. Ze zijn open voor nieuwe ideeën.
 -	De doelgroep houd van een duidelijk thema en een mooie en simpele UI.
+
 #### Interviews
 Om echt direct van de doelgroep af te weten besloot ik een app te zoeken die soortgelijk is aan mijn concept en direct aan mensen te vragen voor een korte interview. Ik heb de vragen expres vrij informeel gehouden zodat ik hopelijk de interview lang door kon houden.
 De _Bottled_ app heb ik gekozen om te gebruiken voor de interviews. De app heeft ook de brief in de fles concept en aangezien de app vrij populair kan je heel snel met heel veel mensen praten (kwantiteit is heel erg nodig aangezien interviews via het internet niet zo snel gebeuren en ook snel stil kunnen vallen). Meer over de app is [hier](#bottled) te vinden.
+
 ##### Interviewplan
 | Introductie |  |
 | ------------- |:-------------:|
@@ -119,7 +122,7 @@ Ik heb twee interviews gekregen na het versturen van mijn brief. De interviews w
 | What you like to see anything about the app changed or added or removed? | I would want to remove the Stamp and Achievements mechanic on the Slowly app. |
 
 #### Empathy map
-Voor de empathy map heb ik data gebruikt van de interviews, en ook van de recencies uit de apps in de [Market onderzoek](#market).
+Voor de empathy map heb ik data gebruikt van de interviews, en ook van de recencies uit de geselecteerde apps.
  
 <img src="img/Empathy-Map.png" width="700px" alt="Een empathy map van de doelgroep">
 
@@ -131,7 +134,7 @@ De _Bottled_ app heeft eigenlijk hetzelfde concept als die van mij. Hieruit kan 
 -	Zodra de gebruiker een fles heeft gekregen heeft die 24 uur om die te houden of lost te laten.
 -	Als ze de fles behouden, dan opent een chatroom tussen de twee personen.
 -	Je kan ook elke dag publiek iets posten, dit zijn eilanden en deze eilanden kunnen of helemaal publiek zijn, of je kan een privé eiland maken met vrienden binnen de app.
--	De app limiteert hoeveel brieven je kan versturen: ze kunnen of gevonden in schatkisten die elk uur open gemaakt kunnen worden.
+-	De app limiteert hoeveel brieven je kan versturen: ze kunnen gevonden in schatkisten die elk uur open gemaakt kunnen worden.
 
 <img src="img/Bottled.jpg" width="700px" alt="Screenshots van de Bottled app">
 
@@ -140,9 +143,8 @@ De _Bottled_ app heeft eigenlijk hetzelfde concept als die van mij. Hieruit kan 
 De _Slowly_ app is meer gefocust op het concept van pen pal, oftewel brieven heen en weer sturen naar elkaar om daaruit een vriendschap te vormen. De app bevat de volgende functionaliteiten:
 -	Je schrijft een brief en _Slowly_ gaat automatisch je met iemand matchen op basis van parameters dat je vooraf aangeeft.
 -	Je kan de brief als draft opslaan om deze later weer verder te gaan schrijven.
--	Brieven komen binnen in een postbus, dit gebeurt niet snel en je moet dus een vrij lange tijd wachten voordat je deze binnen krijgt.
+-	Brieven komen binnen in een postbus. Als een brief in jouw postbus binnenkomt moet je wachten voordat je brief kan lezen. De wachttijd is afhankelijk van de afstand tussen de twee personen die een correspondentie hebben. Dit doen ze om te zorgen dat het brief contact van een pen pal de zelfde waarde heeft als dat het vroeger was (je moest echt wel iets schrijven in die brief, want daarna was het gewoon wachten voor een antwoord).
 -	Zodra je een brief hebt verstuurd naar iemand of eentje heb binnengekregen word je vrienden met deze persoon. Daarna heb je dus de optie om meer brieven te sturen.
--	Als een brief in jouw postbus binnenkomt moet je wachten voordat je brief kan lezen. De wachttijd is afhankelijk van de afstand tussen de twee personen die een correspondentie hebben. Dit doen ze om te zorgen dat het brief contact van een pen pal de zelfde waarde heeft als dat het vroeger was (je moest echt wel iets schrijven in die brief, want daarna was het gewoon wachten voor een antwoord).
 
 <img src="img/Slowly.jpg" width="700px" alt="Screenshots van de Slowly app">
 
@@ -157,7 +159,7 @@ De _Daily Postcard_ app is een soort combinatie tussen _Bottled_ en _Slowly_. De
 <img src="img/Daily-Postcard.jpg" width="700px" alt="Screenshots van de Daily Postcard app">
 
 #### Conclusion
-Vooral de apps waar ik de meeste inspiratie uit krijg is ¬_Bottled_ en _Slowly_. Wat ik fijn vind aan _Slowly_ is het dat het meer gefocust op om lange term vrienden te kunnen vinden. Ook doordat het brief concept door de hele communicatie tussen matches doorgaat moedigt het gebruikers aan om echt zinvolle berichten naar elkaar te gaan sturen. Wat wel een nadeel is van _Slowly_ is dat het voor nieuwe gebruikers net wat te sloom gaat (in tegendeel door _Bottled_ waarbij je al heel snel te veel brieven in één keer krijgt waardoor het iets meer als een _Tinder_ begint aan te voelen).
+Vooral de apps waar ik de meeste inspiratie uit krijg is _Bottled_ en _Slowly_. Wat ik fijn vind aan _Slowly_ is het dat het meer gefocust op om lange term vrienden te kunnen vinden. Ook doordat het brief concept door de hele communicatie tussen matches doorgaat moedigt het gebruikers aan om echt zinvolle berichten naar elkaar te gaan sturen. Wat wel een nadeel is van _Slowly_ is dat het voor nieuwe gebruikers net wat te sloom gaat (in tegendeel met _Bottled_ waarbij je al heel snel te veel brieven in één keer krijgt waardoor het iets meer als een _Tinder_ begint aan te voelen).
 
 _Bottled_ heeft ook een meer publiekere plek om brieven te posten (met hun eilanden). Dit had ik al soort van in gedachten, maar het thema van verschillende eilanden hebben is een hele goede toepassingen daarbij. Zo kan de gebruiker ook kiezen wie allemaal hun brieven mogen lezen (ook omdat de gebruiker elke 24uur pas iets kan plaatsen werkt het ook een soort publieke dagboek).
 
