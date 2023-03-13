@@ -174,18 +174,15 @@ Het idee van de postduif uit _Daily Postcard_ lijkt me ook heel goed passen bij 
 Al deze informatie ga ik meenemen in mijn totaalconcept zoals al te zien was bij het hoofdstuk [Concept](#concept).
 
 # Design
-Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/mood-board
-* http://styletil.es
+Omdat de thema gaat over een brief in een fles (en deze flessen op een strand gevonden worden) was dat een grote inspiratie om strand als thema aan te houden voor de webapp.
+
+Qua kleuren zocht ik vooral voor avontuurlijke kleuren en die ook een beetje donker waren (dark mode is een heel populair thema en geeft ook iets meer “rust” dan een heldere light mode. Op zich is ook een switch tussen de twee te coderen, maar afhankelijk van de tijd nemen we _dark mode first_ aan).
+
+<img src="img/" width="700px" alt="Een style tile van de design van het concept">
 
 # Interface
 
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
+De wireframes besloot ik met lo-fi aan te geven aangezien [design](#design) de stijl van het product vrij duidelijk aangeeft.
 
-You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
-
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/workshop/sketching
-* https://cmdmethods.nl/cards/stepping-stones/design-specification
+<img src="img/" width="700px" alt="Een lo-fi wireflow van het concept">

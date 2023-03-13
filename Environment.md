@@ -1,36 +1,80 @@
 # Table of Contents
 [Version Control](#version-control)
 
-[Linters](#linters)
+[Linters and Formatters](#linters-and-formatters)
 
 [Local Dev Environment](#local-dev-environment)
 
 # Version Control
 
-Write about how you version control your application.
+## Work Method
+Het version control systeem dat wordt gebruikt voor dit project is Git. Zodra een onderdeel van het project is uitgewerkt (het kan iets klein zijn zoals code opschonen, of groter zoals de CSS van een pagina uitwerken) dan wordt dit gecommit en daarna gepusht.
 
-* Do you use different branches for different features?
-* How do you write your commit messages?
-* When do you commit? 
+Bij commit messages wordt er eerst kort verteld wat er **gedaan** is (bijv. Create connection to database, Update lincense, Edit readme, etc.).
 
-Additionally you can explain how you use GitHub.
+Daaronder kan nog meer uitgelegd worden wat er precies is gedaan en of er nog iets extra’s gedaan moet worden (bijv. “Added code so that the database can be connected, but so far it can’t fetch data yet”, “Finished adding the final sections to the readme”, etc.).
 
-* Do you use the commandline and what commands do you typically use?
-* Do you use a GUI or the version control build into your code editor?
+Bij het individuele gedeelte van het project worden branches niet sterk gebruikt. De enige keer wanneer het van toepassing kan zijn is wanneer een aangepast onderdeel van het project mogelijk wat code kan breken.
 
-Did you encouter any problems while setting up GitHub?
+## Applications Used
+Voor het pushen werd Git Bash in het begin van het project gebruikt om bekend te worden met de commandline, maar voor het grootste gedeelte van het project is Github desktop gebruikt. De set up is wel via commandline gedaan door `git init` en `git clone` commando’s (access tokens zijn hierbij niet gebruikt).
 
-* Are you using SSH or personal access token?
-* Did you have any merge conflicts or problems when merging?
+Via GitHub Desktop gaat alles zonder problem (cloning, branching, meging, etc.).
 
-# Linters
+# Linters and Formatters
 
-Write about how you implemented linters and how you researched them.
+## Linters
+Waarom gebruik je _
+Andere linters waar ik naar heb gekeken zijn:
+- Eslint
+De reden waarom ik deze niet heb gekozen
+## Formatters
+De formatters die ik gebruik tijdens het project heet _Prettier_. _Prettier_ is namelijk bruikbaar voor heel veel verschillende talen en is makkelijk aan te passen zodat je je eigen regels bij kan toevoegen. (NOG NIET KLAAR)
+Andere formatters waar ik naar heb gekeken zijn:
+- Editor config
+De reden waarom ik deze niet heb gekozen is omdat _Prettier_ wat duidelijker was in zijn set-up, en vooral hun flexibele en brede werking was net wat beter dan de andere opties.
 
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
+## Configuration
+.
+How did you configure the linters and what rules are you using?
+
+## Refractoring
+Naast linters en formatters heb ik ook voor speciek CSS wat extra regels neer gezet om te zorgen dat het overzichtelijk blijft. Hier volgt een template die ik heb gebruikt als guideline tijdens het project.
+```
+/* TEMPLATE */
+
+selector {
+visbility
+variables
+display
+
+positioning
+transform
+margin
+border
+padding
+box-shadow
+
+overflow
+cursor
+size
+
+list
+font
+text
+color
+outline
+background
+
+z-index
+animation
+transition
+}
+```
+
+## Usage
+De linters en formatters draaien elke keer als ik een file opsla. Ze zijn opgeslagen als een extensie.
+(MISSCHIEN IN LINTERS EN FORMATTERS KOPJE TE GOOIEN)
 
 # Local Dev Environment
 
