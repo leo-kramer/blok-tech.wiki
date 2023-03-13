@@ -1,13 +1,17 @@
 # Table of Contents
-[Project Tech](#project-tech)
+[Concept](#concept)
 
-[Backend Development](#backend-development)
+[Job Stories](#job-stories)
 
-[Frontend Development](#frontend-development)
+[Requirement List](#requirement-list)
 
-# Project Tech
+[Technical Research](#technical-research)
 
-## Concept
+[Design](#design)
+
+[Interface](#interface)
+
+# Concept
 Bij de les van Project Tech heb ik de volgende brainstorm gedaan om op mijn concept te komen:
 
 <img src="img/Brainstorm.jpg" width="300px" alt="Een brainstorm naar een concept toe">
@@ -23,7 +27,7 @@ Deze illustraties heb ik daarna concreter gemaakt m.b.v. wireframes:
 <img src="img/Wireframes.jpg" width="300px" alt="Wireframes van één functie in het totaalconcept">
 
 
-## Job Stories
+# Job Stories
 Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories.
 
 1.	Wanneer ik een fles in de oceaan wil gooien, wil ik het kunnen vullen met een brief, zodat ik een bericht kan versturen naar een onbekend persoon.
@@ -51,7 +55,7 @@ Uit al deze job stories heb ik besloten te gaan focussen op de volgende:
 Een groot onderdeel van de functie is dat je de content moet maken die in de fles komt te zitten. Aangezien het concept zelf is gebaseerd op het idee van een brief in fles, zullen waarschijnlijk brieven de grote focus hierbij zijn. Voor die reden kies ik om dus vooral te focussen aan het schrijven van deze content. Ook denk ik dat het mooie uitdaging zou zijn om een soort tekst editor werkende te maken voor gebruikers.
 
 
-## Requirement List
+# Requirement List
 | Requirements | MoSCoW |
 | ------------- |:-------------:|
 | De gebruiker moet een brief kunnen schrijven. | M |
@@ -67,10 +71,10 @@ Een groot onderdeel van de functie is dat je de content moet maken die in de fle
 | De gebruiker moet de mogelijkheid kunnen hebben om hun brief publiek te posten. | C |
 | De gebruiker moet kunnen zien wie allemaal hun brief heeft gelezen en hun reacties daarop als ze die publiek gedeeld hebben. | C |
 
-## Technical Research
+# Technical Research
 
-### Target Audience
-#### Reviews 
+## Target Audience
+### Reviews 
 Om al een beetje idee te krijgen van wat voor soort doelgroep relevant is aan het concept heb ik de reviews gepakt van drie verschillende apps: _Bottled, Slowly,_ en _Daily Postcard_. Hier zijn mijn vondsten:
 -	De doelgroep zoekt nieuwe mensen te leren kennen. Ze zoeken specifiek voor andere culturen (en daar variatie in).
 -	De doelgroep is vrij introvert, ze willen dus het liefst indirect het eerste bericht sturen en daarna het contact beginnen (je schrijft je bericht naar een onbekend persoon en gooit je gedachten eruit, vandaar kunnen mensen die dat lezen anderen vinden die ze leuk lijken om mee te praten).
@@ -79,11 +83,11 @@ Om al een beetje idee te krijgen van wat voor soort doelgroep relevant is aan he
 -	De doelgroep wilt gaat praten met personen met dezelfde soort interesses als hun. Ze zijn open voor nieuwe ideeën.
 -	De doelgroep houd van een duidelijk thema en een mooie en simpele UI.
 
-#### Interviews
+### Interviews
 Om echt direct van de doelgroep af te weten besloot ik een app te zoeken die soortgelijk is aan mijn concept en direct aan mensen te vragen voor een korte interview. Ik heb de vragen expres vrij informeel gehouden zodat ik hopelijk de interview lang door kon houden.
 De _Bottled_ app heb ik gekozen om te gebruiken voor de interviews. De app heeft ook de brief in de fles concept en aangezien de app vrij populair kan je heel snel met heel veel mensen praten (kwantiteit is heel erg nodig aangezien interviews via het internet niet zo snel gebeuren en ook snel stil kunnen vallen). Meer over de app is [hier](#bottled) te vinden.
 
-##### Interviewplan
+#### Interviewplan
 | Introductie |  |
 | ------------- |:-------------:|
 | Hello there! My name is Leo and I study Communication and Multimedia Design. Right now I’m doing research for a school assignment that includes the app Bottled. Right now I’m in the part of my research where I need to find out more about the audience of Bottled, so I thought I would just directly use the app to ask! If you’re interested in a super small interview and maybe just chat afterwards! Keep the bottle :) | |
@@ -96,7 +100,7 @@ De _Bottled_ app heb ik gekozen om te gebruiken voor de interviews. De app heeft
 | Is there any parts of the app you don’t enjoy? |  |
 | What you like to see anything about the app changed or added or removed? |  |
 
-##### Resultaten
+#### Resultaten
 Ik heb twee interviews gekregen na het versturen van mijn brief. De interviews waren voor een moment allebei tegelijkertijd gedaan. Hierdoor was het af en toe lastig voor mij om te volgen wat er aan de hand was. De reden waarom het zo was gedaan is omdat het internet vaak snel loopt, daardoor was ik bang dat de hele interview kwijt zou raken als ik niet het gesprek telkens probeerde voort te zetten.
 
 | Interview #1 |  |
@@ -121,13 +125,13 @@ Ik heb twee interviews gekregen na het versturen van mijn brief. De interviews w
 | Is there any parts of the app you don’t enjoy? | Constant chatting, access to too many people, and no categorization of users makes this type of random chatting app so dumb. No one talks about interests, no one shares their childhood memory, no one plans to do something in chatting apps. Apps like Slowly really compensates on these problems. The longer text and patience needed to see the reply may help to solve these problems. For Slowly it’s mainly the monetisation. Achievements and stamps and such are just not useful at all. These things also just kind of work as a sort of show-off. How much that person has used the app, it creates class between old users and new users. People with more stamps, people with less stamps, people who have many achievements, those who have little. The app should unite people, not divide them. |
 | What you like to see anything about the app changed or added or removed? | I would want to remove the Stamp and Achievements mechanic on the Slowly app. |
 
-#### Empathy map
+### Empathy map
 Voor de empathy map heb ik data gebruikt van de interviews, en ook van de recencies uit de geselecteerde apps.
  
 <img src="img/Empathy-Map.png" width="700px" alt="Een empathy map van de doelgroep">
 
-### Market
-#### Bottled
+## Market
+### Bottled
 De _Bottled_ app heeft eigenlijk hetzelfde concept als die van mij. Hieruit kan ik dus sterke inspiratie nemen naar hun functies en hoe zij het concept hebben toegepast. De app bevat de volgende functies:
 -	Je schrijft een brief (waarbij het lettertype en het papier zelf erbij kan aanpassen, je kan alleen niet bepaalde stukken van je tekst dikker maken).
 -	Deze brief doe je in een fles en gooi in de oceaan en een willekeurig iemand (of iemand in de parameters die je hebt geselecteerd) krijgt je fles op hun strand.
@@ -139,7 +143,7 @@ De _Bottled_ app heeft eigenlijk hetzelfde concept als die van mij. Hieruit kan 
 <img src="img/Bottled.jpg" width="700px" alt="Screenshots van de Bottled app">
 
 
-#### Slowly
+### Slowly
 De _Slowly_ app is meer gefocust op het concept van pen pal, oftewel brieven heen en weer sturen naar elkaar om daaruit een vriendschap te vormen. De app bevat de volgende functionaliteiten:
 -	Je schrijft een brief en _Slowly_ gaat automatisch je met iemand matchen op basis van parameters dat je vooraf aangeeft.
 -	Je kan de brief als draft opslaan om deze later weer verder te gaan schrijven.
@@ -149,7 +153,7 @@ De _Slowly_ app is meer gefocust op het concept van pen pal, oftewel brieven hee
 <img src="img/Slowly.jpg" width="700px" alt="Screenshots van de Slowly app">
 
 
-#### Daily Postcard
+### Daily Postcard
 De _Daily Postcard_ app is een soort combinatie tussen _Bottled_ en _Slowly_. Deze app gebruikt het idee van ansichtkaarten, kleine brieven die een duif stuurt naar meerdere personen (hoe precies het selectie gedaan wordt en hoeveel mensen de brief tegenkomen is niet duidelijk). De app gebruikt ook de eiland setting net zoals bij _Bottled_. De app heeft de volgende functies:
 -	Je schrijft een ansichtkaart, je kan de kaart zelf aanpassen.
 -	Deze kaart wordt verstuurd naar meerdere mensen door de duif (of je parameters kan aangeven hierbij is onduidelijk, het lijkt dat dat niet kan).
@@ -158,7 +162,7 @@ De _Daily Postcard_ app is een soort combinatie tussen _Bottled_ en _Slowly_. De
 
 <img src="img/Daily-Postcard.jpg" width="700px" alt="Screenshots van de Daily Postcard app">
 
-#### Conclusion
+### Conclusion
 Vooral de apps waar ik de meeste inspiratie uit krijg is _Bottled_ en _Slowly_. Wat ik fijn vind aan _Slowly_ is het dat het meer gefocust op om lange term vrienden te kunnen vinden. Ook doordat het brief concept door de hele communicatie tussen matches doorgaat moedigt het gebruikers aan om echt zinvolle berichten naar elkaar te gaan sturen. Wat wel een nadeel is van _Slowly_ is dat het voor nieuwe gebruikers net wat te sloom gaat (in tegendeel met _Bottled_ waarbij je al heel snel te veel brieven in één keer krijgt waardoor het iets meer als een _Tinder_ begint aan te voelen).
 
 _Bottled_ heeft ook een meer publiekere plek om brieven te posten (met hun eilanden). Dit had ik al soort van in gedachten, maar het thema van verschillende eilanden hebben is een hele goede toepassingen daarbij. Zo kan de gebruiker ook kiezen wie allemaal hun brieven mogen lezen (ook omdat de gebruiker elke 24uur pas iets kan plaatsen werkt het ook een soort publieke dagboek).
@@ -169,17 +173,19 @@ Het idee van de postduif uit _Daily Postcard_ lijkt me ook heel goed passen bij 
 
 Al deze informatie ga ik meenemen in mijn totaalconcept zoals al te zien was bij het hoofdstuk [Concept](#concept).
 
+# Design
+Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
 
-# Backend Development
+Methods that can be used for research:
+* https://cmdmethods.nl/cards/stepping-stones/mood-board
+* http://styletil.es
 
-## Package Research
+# Interface
 
+Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
 
-# Frontend Development
+You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
 
-## Progressive Enhancement Research
-
-Explain in your own words what a progressive enhancement is. Then document the research you did on your progressive enhancement feature. 
-
-* What examples did you find? 
-* Did you make any sketches of your progressive enhancement idea?
+Methods that can be used for research:
+* https://cmdmethods.nl/cards/workshop/sketching
+* https://cmdmethods.nl/cards/stepping-stones/design-specification
