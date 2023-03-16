@@ -14,18 +14,18 @@ De volgende NPM Packages heb ik allemaal geïnstalleerd:
 - Handlebars
 > _Handlebars_ is een templating engine. Ik leg er meer over uit in [het Templating hoofdstuk](#templating).
 - MongoDB
-> Met het _MongoDB_ NPM package kan ik verbinden naar mijn database bij _Mongo_.
+> Met het _MongoDB_ NPM-package kan ik verbinden naar mijn database bij _Mongo_.
 - Quill
 > _Quill_ is een WYSIWYG (What You See Is What You Get) tekst editor. Hiermee kan de gebruiker niet alleen tekst typen in een tekstveld, maar deze dus ook stijlen. Dit doet _Quill_ d.m.v. HTML, dit betekent dus dat deze data ook op te halen naar de database en makkelijk met styling te printen is bij een ander gedeelte van de website. Ook heeft _Quill_ heel veel configuratie opties.
 - ESLint
-_ESLint_ is een linter die checkt of je code niet alleen semantisch correct is, maar ook consistent in stijl.
--Nodemon
-Met _Nodemon_ gaat automatisch je server runnen zodra je iets geüpdatet hebt. Normaal zou je bij elke verandering in de terminal `node server.js` moeten runnen om je pagina te kunnen herladen. Door middel van de run script hieronder kan _Nodemon_ automatisch `node server.js` in de terminal doen bij elke verandering.
-`
+> _ESLint_ is een linter die checkt of je code niet alleen semantisch correct is, maar ook consistent in stijl.
+- Nodemon
+> Met _Nodemon_ gaat automatisch je server runnen zodra je iets geüpdatet hebt. Normaal zou je bij elke verandering in de terminal `node server.js` moeten runnen om je pagina te kunnen herladen. Door middel van de run script hieronder kan _Nodemon_ automatisch `node server.js` in de terminal doen bij elke verandering.
+```
 "scripts": {
     "start": "nodemon server.js"
   },
-`
+```
 Daarna run je `npm run start` in de terminal om je de run script te laten werken.
 
 # Templating
@@ -35,9 +35,10 @@ Andere templating engine waar ik naar gekeken heb zijn:
 - EJS
 > _EJS_ is een templating engine waarbij je JavaScript code kunt integreren in HTML-templates. De syntax is dus nog eenvoudiger hierbij dan bij _Handlebars_
 De reden waarom ik toch alsnog voor _Handlebars_ heb gekozen is omdat het net wat meer mogelijkheden heeft dan _EJS_. Het kost dan misschien net wat meer tijd om in te springen ermee, maar uiteindelijk heb je wel meer mogelijkheden.
+
 Bij _Handlebars_ heb je de volgende onderdelen:
 - Expressions
-> Met expressions kan je data opverschillende aanroepen waardoor je net even een andere output krijgt. Features die mij zelf heel handig uitkwamen was HTML-escaping (waarbij _Handlebars_ dan data met HTML erin uitprint met de HTML werkende) en “Changing the context” (dit zijn functies zoals `{{each}}{{/each}}` waarbij je elk datapunt apart uitprint.
+> Met expressions kan je data op verschillende manieren aanroepen waardoor je net even een andere output krijgt. Features die mij zelf heel handig uitkwamen was HTML-escaping (waarbij _Handlebars_ dan data met HTML erin uitprint met de HTML werkende) en “Changing the context” (dit zijn functies zoals `{{each}}{{/each}}` waarbij je elk datapunt apart uitprint.
 - Helpers
 > Helpers zijn functies waarmee je extra functionaliteiten kan toevoegen aan _Handlebars_ (bijv. de data in hoofdletters uitprinten). Aangezien helpers eigenlijk gewoon functies zijn heb je ontzettend veel mogelijkheden in hoe je ze kan toepassen.
 - Partials
@@ -52,13 +53,15 @@ Alle client gerelateerde pagina’s zijn zo gestructureerd:
 <img src="img/Screenshot-15-03-07-44.png" width="200px" alt="Een screenshot van de mappenstructuur, client-side">
  
 Door middel van _Handlebars_ heb ik contact met de server en de data daaruit.
-Voor de server gerelateerde bestanden is het zo gestructeerd:
+Voor de server gerelateerde bestanden is het zo gestructureerd:
 
 <img src="img/Screenshot-15-03-07-47.png" width="200px" alt="Een screenshot van de mappenstructuur, server-side">
  
-Server.js is eigenlijk het bestand waaraan voor gewerkt wordt verbinding te maken met de server en deze door te communiceren naar de client-side.
+Server.js is eigenlijk het bestand waaraan voorgewerkt wordt verbinding te maken met de server en deze door te communiceren naar de client-side.
+
 ## Data Flow
 Op dit moment de data die naar de database wordt verstuurd is wanneer je een brief ondertekent. De huidige datum en de inhoud van de brief wordt dan opgeslagen in de database. Deze data kan je dan weer zien in de drafts pagina.
+
 Form die de data verstuurd naar de database:
 
 ```
@@ -109,7 +112,15 @@ app.get("/drafts", async (req, res) => {
         {{/each}}
 ```
 
-
+## Route structure
+De routes zijn minimaal zo opgesteld:
+```
+app.get("/", (req, res) => {
+    res.render("home.hbs");
+    res.status(200);
+});
+```
+Deze stuk code wordt voor elke pagina herhaald maar dan volgens de informatie nodig voor deze pagina.
 
 # Database Structure
 Ik gebruik drie collections binnen mijn database:
@@ -119,7 +130,7 @@ Ik gebruik drie collections binnen mijn database:
 <img src="img/Screenshot-15-03-08-12.png" width="600px" alt="Een screenshot van de collection bottles">
 
 - letters
-> Letters bevat alle data over de brieven die je schrijft. Het heeft data voor de tekst, de laatste datum waarop de brief is geüpdatet (oftewel is in geschreven), en of de brief een handtekening bevat.
+> Letters bevat alle data over de brieven die je schrijft. Het heeft data voor de tekst, de laatste datum waarop de brief is geüpdatet (oftewel is ingeschreven), en of de brief een handtekening bevat.
 
 <img src="img/Screenshot-15-03-08-13.png" width="600px" alt="Een screenshot van de collection letters">
 

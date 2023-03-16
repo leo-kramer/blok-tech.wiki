@@ -22,7 +22,7 @@ Week 1 was echt het begin van het project dus bij het codeer gedeelte is er niet
 - Repository van het project lokaal gelinkt met Git
 - Repository van de wiki lokaal gelinkt met Git
 - Readme, license toegevoegd aan project
-- package.json aangemaakt met infomatie erin
+- package.json aangemaakt met informatie erin
 
 ## Week 2
 ### How Was It?
@@ -75,16 +75,27 @@ Week 5 is technisch gezien de week waar we inzitten wanneer dit document opgelev
 ### Accomplished
 - Style tile gemaakt
 - Wireflow gemaakt
-- Linters en formatters onderzoek verwerkt
-- Tekst geschreven voor Version Control en Local Dev Environment hoofdstukken
-- Proces hoofdstuk geschreven
-- Nep data gemaakt om te gebruiken voor dynamische data
+- Onderzoek verwerkt
+	- Linters en formatters
+	- NPM packages
+	- Templating engines
+	- Progressive enhancement
+- Tekst geschreven voor de hoofdstukken
+	- Version Control
+	- Local Dev Environment
+	- Application Structure
+	- Database Structure
+	- Client-side Component
+	- Process
+- Nieuwe assets gemaakt en oude verbeterd
+- Nep data gemaakt om te laten zien waar nodig
 
 ### Coding
-- Letter editor afgemaakt met CSS
+- Letter editor, bottle editor, en drafts afgemaakt met CSS
 - JavaScript verwerkt met enige interacties binnen Letter editor pagina
 - Quill tekst editor verwerkt in letter pagina
 - Dynamische data werkende gekregen met Handlebars
+- Database haalt data op van tekst editor en laat het dynamisch zien in drafts (met styling)
 
 # Resources
 ## Technical Research

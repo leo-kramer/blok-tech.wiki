@@ -18,17 +18,17 @@ Bij de les van Project Tech heb ik de volgende brainstorm gedaan om op mijn conc
 
 Het idee van een brief in de fles doen leek me heel aantrekkelijk. Het is niet alleen een idee die ik zelf niet vaak ben tegengekomen, maar ik denk dat een applicatie die personen matched op basis van een willekeurig proces ook heel interessant kan werken.
 
-Nadat ik een idee had voor wat voor soort concept ik wou gaan vormen heb ik wat onderzoek gedaan achter het idee en de doelgroep waarvoor ik het zou maken. Hieruit heb ik nog wat schetsen gemaakt om het totaalconcept te illustreren:
+Nadat ik een idee wat voor soort concept ik wou gaan vormen heb ik wat onderzoek gedaan achter het idee en de doelgroep waarvoor ik het zou maken. Hieruit heb ik nog wat schetsen gemaakt om het totaalconcept te illustreren:
 
 <img src="img/Totaalconcept.jpg" width="450px" alt="Illustraties die het totaalconcept uit beelden">
 
-Deze illustraties heb ik daarna concreter gemaakt m.b.v. wireframes:
+Deze illustraties heb ik daarna concreter gemaakt d.m.v. wireframes:
 
 <img src="img/Wireframes.jpg" width="300px" alt="Wireframes van één functie in het totaalconcept">
 
 
 # Job Stories
-Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories.
+Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories. 
 
 1.	Wanneer ik een fles in de oceaan wil gooien, wil ik het kunnen vullen met een brief, zodat ik een bericht kan versturen naar een onbekend persoon.
 2.	Wanneer ik een brief schrijf, wil ik zelf kunnen beslissen of die anoniem is of niet, zodat ik vrij kan zijn in mijn expressie in de brief.
@@ -50,9 +50,10 @@ De inspiratie voor bepaalde functies vanuit mijn [market onderzoek](#market) lop
 
 Uit al deze job stories heb ik besloten te gaan focussen op de volgende:
 
-> 4. Wanneer ik een brief schrijf, wil ik de tekst kunnen aanpassen zoals ik dat zou willen, zodat ik meer mogelijkheden heb om mijn woorden duidelijker over te laten komen.
+> 4.	Wanneer ik een brief schrijf, wil ik de tekst kunnen aanpassen zoals ik dat zou willen, zodat ik meer mogelijkheden heb om mijn woorden duidelijker over te laten komen.
 
 Een groot onderdeel van de functie is dat je de content moet maken die in de fles komt te zitten. Aangezien het concept zelf is gebaseerd op het idee van een brief in fles, zullen waarschijnlijk brieven de grote focus hierbij zijn. Voor die reden kies ik om dus vooral te focussen aan het schrijven van deze content. Ook denk ik dat het mooie uitdaging zou zijn om een soort tekst editor werkende te maken voor gebruikers.
+
 
 
 # Requirement List
@@ -80,17 +81,17 @@ Om al een beetje idee te krijgen van wat voor soort doelgroep relevant is aan he
 -	De doelgroep is vrij introvert, ze willen dus het liefst indirect het eerste bericht sturen en daarna het contact beginnen (je schrijft je bericht naar een onbekend persoon en gooit je gedachten eruit, vandaar kunnen mensen die dat lezen anderen vinden die ze leuk lijken om mee te praten).
 -	De doelgroep is dol op schrijven en wilt niet gelimiteerd zijn daarin. Foto’s en lange tekst vinden ze juist leuk.
 -	De doelgroep heeft veel geduld, ze vinden het belangrijker dat een correspondentie meerwaarde heeft dan dat het snel gaat.
--	De doelgroep wilt gaat praten met personen met dezelfde soort interesses als hun. Ze zijn open voor nieuwe ideeën.
--	De doelgroep houd van een duidelijk thema en een mooie en simpele UI.
+-	De doelgroep wil gaat praten met personen met dezelfde soort interesses als hun. Ze zijn open voor nieuwe ideeën.
+-	De doelgroep houdt van een duidelijk thema en een mooie en simpele UI.
 
 ### Interviews
-Om echt direct van de doelgroep af te weten besloot ik een app te zoeken die soortgelijk is aan mijn concept en direct aan mensen te vragen voor een korte interview. Ik heb de vragen expres vrij informeel gehouden zodat ik hopelijk de interview lang door kon houden.
+Om echt direct van de doelgroep af te weten besloot ik een app te zoeken die soortgelijk is aan mijn concept en direct aan mensen te vragen voor een kort interview. Ik heb de vragen expres vrij informeel gehouden zodat ik hopelijk de interview lang door kon houden.
 De _Bottled_ app heb ik gekozen om te gebruiken voor de interviews. De app heeft ook de brief in de fles concept en aangezien de app vrij populair kan je heel snel met heel veel mensen praten (kwantiteit is heel erg nodig aangezien interviews via het internet niet zo snel gebeuren en ook snel stil kunnen vallen). Meer over de app is [hier](#bottled) te vinden.
 
 #### Interviewplan
 | Introductie |  |
 | ------------- |:-------------:|
-| Hello there! My name is Leo and I study Communication and Multimedia Design. Right now I’m doing research for a school assignment that includes the app Bottled. Right now I’m in the part of my research where I need to find out more about the audience of Bottled, so I thought I would just directly use the app to ask! If you’re interested in a super small interview and maybe just chat afterwards! Keep the bottle :) | |
+| Hello there! My name is Leo and I study Communication and Multimedia Design. Right now, I’m doing research for a school assignment that includes the app Bottled. Right now I’m in the part of my research where I need to find out more about the audience of Bottled, so I thought I would just directly use the app to ask! If you’re interested in a super small interview and maybe just chat afterwards! Keep the bottle :) | |
 | **Vragen** | **Antwoorden** |
 | Naam, land, gender, leeftijd	|  |
 | What made you wanna download this app? |  |
@@ -147,8 +148,8 @@ De _Bottled_ app heeft eigenlijk hetzelfde concept als die van mij. Hieruit kan 
 De _Slowly_ app is meer gefocust op het concept van pen pal, oftewel brieven heen en weer sturen naar elkaar om daaruit een vriendschap te vormen. De app bevat de volgende functionaliteiten:
 -	Je schrijft een brief en _Slowly_ gaat automatisch je met iemand matchen op basis van parameters dat je vooraf aangeeft.
 -	Je kan de brief als draft opslaan om deze later weer verder te gaan schrijven.
--	Brieven komen binnen in een postbus. Als een brief in jouw postbus binnenkomt moet je wachten voordat je brief kan lezen. De wachttijd is afhankelijk van de afstand tussen de twee personen die een correspondentie hebben. Dit doen ze om te zorgen dat het brief contact van een pen pal de zelfde waarde heeft als dat het vroeger was (je moest echt wel iets schrijven in die brief, want daarna was het gewoon wachten voor een antwoord).
--	Zodra je een brief hebt verstuurd naar iemand of eentje heb binnengekregen word je vrienden met deze persoon. Daarna heb je dus de optie om meer brieven te sturen.
+-	Brieven komen binnen in een postbus. Als een brief in jouw postbus binnenkomt moet je wachten voordat je brief kan lezen. De wachttijd is afhankelijk van de afstand tussen de twee personen die een correspondentie hebben. Dit doen ze om te zorgen dat het brief contact van een pen pal dezelfde waarde heeft als dat het vroeger was (je moest echt wel iets schrijven in die brief, want daarna was het gewoon wachten voor een antwoord).
+-	Zodra je een brief hebt verstuurd naar iemand of eentje hebt binnengekregen word je vrienden met deze persoon. Daarna heb je dus de optie om meer brieven te sturen.
 
 <img src="img/Slowly.jpg" width="700px" alt="Screenshots van de Slowly app">
 

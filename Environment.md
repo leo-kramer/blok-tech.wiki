@@ -8,7 +8,7 @@
 # Version Control
 
 ## Work Method
-Het version control systeem dat wordt gebruikt voor dit project is Git. Zodra een onderdeel van het project is uitgewerkt (het kan iets klein zijn zoals code opschonen, of groter zoals de CSS van een pagina uitwerken) dan wordt dit gecommit en daarna gepusht.
+Het version control systeem dat wordt gebruikt voor dit project is Git. Zodra een onderdeel van het project is uitgewerkt (het kan iets klein zijn zoals code opschonen, of groter zoals de CSS van een pagina uitwerken) dan wordt dit ge-commit en daarna gepusht.
 
 Bij commit messages wordt er eerst kort verteld wat er **gedaan** is (bijv. Create connection to database, Update lincense, Edit readme, etc.).
 
@@ -19,7 +19,7 @@ Bij het individuele gedeelte van het project worden branches niet sterk gebruikt
 ## Applications Used
 Voor het pushen werd Git Bash in het begin van het project gebruikt om bekend te worden met de commandline, maar voor het grootste gedeelte van het project is Github desktop gebruikt. De set up is wel via commandline gedaan door `git init` en `git clone` commando’s (access tokens zijn hierbij niet gebruikt).
 
-Via GitHub Desktop gaat alles zonder problem (cloning, branching, meging, etc.).
+Via GitHub Desktop gaat alles zonder problemen (cloning, branching, meging, etc.).
 
 # Linters and Formatters
 ## Linters
@@ -27,9 +27,9 @@ Via GitHub Desktop gaat alles zonder problem (cloning, branching, meging, etc.).
 De linters voor het project waren lastig te vinden. Uiteindelijk heb ik besloten _ESLint_ te gebruiken. _ESLint_ wordt gebruikt voor JavaScript validatie, maar met plug-ins kan je het ook werkende krijgen voor CSS en HTML.
 Andere linters waar ik naar heb gekeken zijn:
 - W3C HTML Validator
-_W3C HTML Validator_ heeft vooral één groot voordeel en één groot nadeel. Wat _W3C HTML Validator_ uniek maakt is dat het een online tool is. Dit betekent dat je je code via hun website checkt, dit zorgt er wel voor dat het een tool is die niet heel flexibel is en ook niet sterk te implementeren tijdens het codeer proces. Wel geeft _W3C HTML Validator_ een gedetailleerde rapport van je code waardoor je sneller begrijpt wat er verandert moet worden om alles semantisch correcter te schrijven.
+> _W3C HTML Validator_ heeft vooral één groot voordeel en één groot nadeel. Wat _W3C HTML Validator_ uniek maakt is dat het een online tool is. Dit betekent dat je je code via hun website checkt, dit zorgt er wel voor dat het een tool is die niet heel flexibel is en ook niet sterk te implementeren tijdens het codeer proces. Wel geeft _W3C HTML Validator_ een gedetailleerd rapport van je code waardoor je sneller begrijpt wat er verandert moet worden om alles semantisch correcter te schrijven.
 - Stylelint
-_Stylelint_ wordt gebruikt voor CSS validatie. Heel veel van de kwaliteit die _ESLint_ heeft bevat _Stylelint_ ook, maar is dus specifiek voor CSS code in plaats van JavaScript.
+> _Stylelint_ wordt gebruikt voor CSS validatie. Heel veel van de kwaliteit die _ESLint_ heeft bevat _Stylelint_ ook, maar is dus specifiek voor CSS code in plaats van JavaScript.
 De reden waarom ik deze niet heb gekozen en wel voor _ESLint_ komt omdat _ESLint_ via plug-ins bruikbaar is voor meerdere talen (dat maakt het flexibel).
 ### Configuration
 Via de command line heb ik de volgende configuratie meegegeven:
@@ -46,10 +46,11 @@ Tijdens het project maak ik gebruik van _Prettier_. _Prettier_ is namelijk een -
 
 Andere formatters waar ik naar heb gekeken zijn:
 - Editor config
-_EditorConfig_ is een configuratiebestand dat kan gebruikt om regels op te stellen. Het is daarom eenvoudig in te stellen kan gebruikt worden door een groot aantal code-editors. Het heeft alleen geen standaard regels waarop je al kan werken.
+> _EditorConfig_ is een configuratiebestand dat kan gebruikt om regels op te stellen. Het is daarom eenvoudig in te stellen kan gebruikt worden door een groot aantal code-editors. Het heeft alleen geen standaardregels waarop je al kan werken.
 - Beautify
-_Beautify_ is zeer aanpasbaar, zodat je je eigen opmaakregels kunt specificeren of een van de vele vooraf gedefinieerde regelsets kunt gebruiken. Een van de belangrijkste voordelen van _Beautify_ is dat het eenvoudig te installeren en te gebruiken is en dat het kan worden gebruikt met een groot aantal talen.
-Wat vooral mij aantrok om _Prettier_ te gebruiken was het feit dat _Prettier_ een opinionated formatter is. Het misschien iets minder flexibel dan non-opinionated formatters, maar het is wel consistenter in formatting. Ook is het beschikbaar voor ontzettend veel programmeer talen en code editors waardoor ik deze ene formatter voor het hele project zo’n beetje kan gebruiken.
+> _Beautify_ is zeer aanpasbaar, zodat je je eigen opmaakregels kunt specificeren of een van de vele vooraf gedefinieerde regelsets kunt gebruiken. Een van de belangrijkste voordelen van _Beautify_ is dat het eenvoudig te installeren en te gebruiken is en dat het kan worden gebruikt met een groot aantal talen.
+
+Wat vooral mij aantrok om _Prettier_ te gebruiken was het feit dat _Prettier_ een opinionated formatter is. Het misschien iets minder flexibel dan non-opinionated formatters, maar het is wel consistenter in formatting. Ook is het beschikbaar voor ontzettend veel programmeertalen en code editors waardoor ik deze ene formatter voor het hele project zo’n beetje kan gebruiken.
 
 ### Configuration
 Bij de configuratie heb ik de meeste settings hetzelfde gehouden. Hieronder is te zien de regels die ik zelf nog aangepast had om mijn eigen stijl te kunnen onderhouden:
@@ -57,12 +58,12 @@ Bij de configuratie heb ik de meeste settings hetzelfde gehouden. Hieronder is t
 <img src="img/Screenshot-14-03-01-14.png" width="300px" alt="Een screenshot van de configuratie bij Prettier">
 
 ### Usage
-_Prettier_ runt elke keer als een bestand opgeslagen word. Ook kan ik direct via Visual Studio Code het document formatten.
+_Prettier_ runt elke keer als een bestand opgeslagen wordt. Ook kan ik direct via Visual Studio Code het document formatten.
 
 <img src="img/Screenshot-14-03-01-09.png" width="300px" alt="Een screenshot die laat zien hoe Prettier een document kan formatten">
 
 ## Refractoring
-Naast linters en formatters heb ik ook voor speciek CSS wat extra regels neer gezet om te zorgen dat het overzichtelijk blijft. Hier volgt een template die ik heb gebruikt als guideline tijdens het project.
+Naast linters en formatters heb ik ook voor specifiek CSS wat extra regels neergezet om te zorgen dat het overzichtelijk blijft. Hier volgt een template die ik heb gebruikt als guideline tijdens het project.
 ```
 /* TEMPLATE */
 
