@@ -87,23 +87,38 @@ Week 5 is technisch gezien de week waar we inzitten wanneer dit document opgelev
 - Dynamische data werkende gekregen met Handlebars
 
 # Resources
+## Technical Research
+[Reviews - Bottled: Message in a Bottle. (z.d.). Google Play. Geraadpleegd op 9 februari 2023, van https://play.google.com/store/apps/details?id=com.bottledapp.bottled](https://play.google.com/store/apps/details?id=com.bottledapp.bottled)
 
-[Reviews - Bottled](https://play.google.com/store/apps/details?id=com.bottledapp.bottled)
+[Reviews - Slowly: Make Global Friends. (z.d.). Google Play. Geraadpleegd op 9 februari 2023, van https://play.google.com/store/apps/details?id=com.slowlyapp](https://play.google.com/store/apps/details?id=com.slowlyapp)
 
-[Reviews – Slowly](https://play.google.com/store/apps/details?id=com.slowlyapp)
+[Reviews - Daily Postcard. (z.d.). Google Play. Geraadpleegd op 9 februari 2023, van https://play.google.com/store/apps/details?id=com.ghplanet.postcard](https://play.google.com/store/apps/details?id=com.ghplanet.postcard)
 
-[Reviews – Daily Postcard](https://play.google.com/store/apps/details?id=com.ghplanet.postcard)
+## Linters and Formatters
+[ESLint: Find and fix problems in your JavaScript code. (2023, 10 maart). Geraadpleegd op 14 maart 2023, van https://eslint.org/](https://eslint.org/)
 
-[ESLint](https://eslint.org/)
+[The W3C Markup Validation Service. (z.d.). W3C HTML Validator. Geraadpleegd op 14 maart 2023, van https://validator.w3.org/](https://validator.w3.org/)
 
-[W3C HTML Validator](https://validator.w3.org/)
+[Stylelint. (z.d.). Geraadpleegd op 14 maart 2023, van https://stylelint.io/](https://stylelint.io/)
 
-[Stylelint](https://stylelint.io/)
+[EditorConfig Team. (z.d.). EditorConfig. Geraadpleegd op 14 maart 2023, van https://editorconfig.org/index](https://editorconfig.org/index)
 
-[EditorConfig](https://editorconfig.org/index)
+[Prettier: Opinionated Code Formatter. (z.d.). Geraadpleegd op 14 maart 2023, van https://prettier.io/](https://prettier.io/)
 
-[Prettier](https://prettier.io/)
+[J. (z.d.). Beautify. Geraadpleegd op 14 maart 2023, van https://codebeautify.org/](https://codebeautify.org/)
 
-[Beautify](https://codebeautify.org/)
+## Local Dev Environment
+[Team, T., & Team, T. (2023, 7 maart). Top 40+ VSCode Extensions for Developers in 2022. The Official Tabnine Blog. Geraadpleegd op 14 maart 2023, van https://www.tabnine.com/blog/top-vscode-extensions/](https://www.tabnine.com/blog/top-vscode-extensions/)
 
-[Visual Studio Code extensies](https://www.tabnine.com/blog/top-vscode-extensions/)
+## Progressive Enhancement
+[Progressive Enhancement. (2023, 21 februari). MDN Web Docs. Geraadpleegd op 16 maart 2023, van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+
+[freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 16 maart 2023, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+
+[Gustafson, A. (2008, 7 oktober). Understanding Progressive Enhancement. A List Apart. Geraadpleegd op 16 maart 2023, van https://alistapart.com/article/understandingprogressiveenhancement/](https://alistapart.com/article/understandingprogressiveenhancement/)
+
+[Brooks, L. (2017, 8 mei). Conditional Loading for Mobile and Desktop. The Content Works. Geraadpleegd op 16 maart 2023, van https://thecontentworks.uk/conditional-loading/](https://thecontentworks.uk/conditional-loading/)
+
+[Gustafson, A. (2008b, oktober 22). Progressive Enhancement with CSS. A List Apart. Geraadpleegd op 16 maart 2023, van https://alistapart.com/article/progressiveenhancementwithcss/](https://alistapart.com/article/progressiveenhancementwithcss/)
+
+[Gustafson, A. (2008c, november 4). Progressive Enhancement with JavaScript. A List Apart. Geraadpleegd op 16 maart 2023, van https://alistapart.com/article/progressiveenhancementwithjavascript/](https://alistapart.com/article/progressiveenhancementwithjavascript/)
