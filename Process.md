@@ -133,3 +133,18 @@ Week 5 is technisch gezien de week waar we inzitten wanneer dit document opgelev
 [Gustafson, A. (2008b, oktober 22). Progressive Enhancement with CSS. A List Apart. Geraadpleegd op 16 maart 2023, van https://alistapart.com/article/progressiveenhancementwithcss/](https://alistapart.com/article/progressiveenhancementwithcss/)
 
 [Gustafson, A. (2008c, november 4). Progressive Enhancement with JavaScript. A List Apart. Geraadpleegd op 16 maart 2023, van https://alistapart.com/article/progressiveenhancementwithjavascript/](https://alistapart.com/article/progressiveenhancementwithjavascript/)
+
+## API’s
+[CSS Font Loading API: Web APIs. (2023, 20 februari). MDN. Geraadpleegd op 16 maart 2023, van https://developer.mozilla.org/en-US/docs/Web/API/CSS_Font_Loading_API](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Font_Loading_API)
+
+[Performance API: Web APIs. (2023, 15 maart). MDN. Geraadpleegd op 16 maart 2023, van https://developer.mozilla.org/en-US/docs/Web/API/Performance_API]( https://developer.mozilla.org/en-US/docs/Web/API/Performance_API)
+
+[HTML Drag and Drop API: Web APIs. (2023, 22 maart). MDN. Geraadpleegd op 16 maart 2023, van https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API]( https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
+
+[File API: Web APIs. (2023, 24 februari). MDN. Geraadpleegd op 24 maart 2023, van https://developer.mozilla.org/en-US/docs/Web/API/File_API]( https://developer.mozilla.org/en-US/docs/Web/API/File_API)
+
+[FileReader: Web APIs. (2023, 20 februari). MDN. Geraadpleegd op 24 maart 2023, van https://developer.mozilla.org/en-US/docs/Web/API/FileReader]( https://developer.mozilla.org/en-US/docs/Web/API/FileReader)
+
+[FileReader JavaScript API. (z.d.). JavaScripture. Geraadpleegd op 24 maart 2023, van https://www.javascripture.com/FileReader#readAsDataURL]( https://www.javascripture.com/FileReader#readAsDataURL)
+
+[File System Access API: Web APIs. (2023, 27 februari). MDN. Geraadpleegd op 25 maart 2023, van https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API]( https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API)

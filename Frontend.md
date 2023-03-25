@@ -3,6 +3,10 @@
 
 [Client-side Component](#client-side-component)
 
+[API's](#apis)
+
+[Consistency with CSS](#consistency-with-css)
+
 # Progressive Enhancement
 ## Definition
 Progressive Enhancement is een ontwerpfilosofie waarbij je gelaagd werkt in de ontwikkeling van je product. De eerste laag is de essentiële functionaliteit die op alle apparaten en browsers zou moeten werken. De tweede laag voegt verbeteringen en extra functionaliteit toe voor gebruikers met meer geavanceerde technologie. Daarna heb je nog de derde laag waarbij je bij de gebruikers meer interactiviteit aanbiedt met je product.
@@ -28,7 +32,7 @@ Met al dit in gedachten heb ik de volgende schetsen gemaakt om af te beelden hoe
 
 # Client-side Component
 ## Component
-Mijn component is een kleine filter functie. Voordat je een fles gooit heeft de gebruiker de optie om hun “trajectory” aan te passen. Daarmee kan dan SandScript profielen gaan filteren op basis van deze voorkeuren.
+Mijn component is een kleine filter functie. Voordat je een fles gooit heeft de gebruiker de optie om hun "trajectory" aan te passen. Daarmee kan dan SandScript profielen gaan filteren op basis van deze voorkeuren.
 Aangezien een match functie al hele klus heb, heb ik dit component simpel gehouden om alleen maar te kunnen illustreren hoe het zou werken in de praktijk:
 Met de plan trajectory component filtert JavaScript de informatie uit de form op basis van de gender die de gebruiker heeft geselecteerd. Daarna, uit de (nep) selectie krijgt de gebruiker een resultaat daaruit. De reden waarom ik heb besloot niet één resultaat weer te geven is omdat als later het component verder uitgewerkt zou worden, dan zouden meerdere resultaten juist beter zijn. Elke categorie waarop de gebruiker een trajectory mee aanpast wordt dan gefilterd door alle profielen en gecombineerd. Pas **daarna** selecteer je één resultaat daaruit.
 Hieronder is de code die deze functionaliteit laat werken.
@@ -171,3 +175,146 @@ async function connectToCluster() {
     }
 }
 ```
+
+# API's
+
+## API Research
+De volgende API’s heb ik naar gekeken:
+- CSS Font Loading
+> De CSS Font Loading API is een API waarbij je via JavaScript fonts kan inladen (in plaats van fonts inladen via CSS). Het is vrij makkelijk om te gebruiken, maar aangezien fonts meer te maken hebben met CSS dan JavaScript is het logischer om deze API niet te gebruiken (ook als JavaScript het niet doet laad je daardoor dus je fonts niet meer, het is dus ook niet progressively enhanced).
+- Performance
+> Performance API is een API waarbij je de prestatie kan meten van je website. Hierbij krijg je handige informatie zoals de aantal events dat wordt toegepast op dat moment, render tijd, server response tijd, etc. Het is handige informatie en zal ook veel helpen om uit te vinden of de website niet te zwaar is voor slome apparaten, maar het duurt wel een tijd om echt te leren hoe je er effectief mee kan werken.
+- HTML Drag and Drop
+> Met Drag and Drop kan je een element binnen een element slepen naar een ander element (bijv. één plaatje verplaatsen naar een andere container element). Deze Web API voegt echt een functionaliteit toe aan het product, alleen past het niet totaal bij het concept. In principe kan het gebruikt worden om draft containers heen en weer te slepen, maar dat is niet per se nodig voor de gebruiker.
+- FileReader
+> De FileReader API maakt gebruikt van de File API. Deze combinatie zorgt ervoor dat de gebruiker bestanden kan uploaden naar de app en met FileReader leest de Web API dan deze bestanden (hiermee kan je dan weer verschillende dingen doen). Deze API past bij het concept aangezien er een knop is in de app die precies deze API’s nodig heeft.
+Zoals het eigenlijk al te lezen is in de uitleg, heb ik besloten met de **FileReader API** te gaan werken. Vooral omdat de FileReader API **progressively enhanced** is. Aangezien de API los werkt van de File API (en deze API werkzaam is met alleen HTML), kan de gebruiker alsnog afbeeldingen uploaden zelfs als CSS en JavaScript niet werkende is. Met deze API krijg ik dus niet alleen een API die echt past bij het concept, maar ook nog eens meer toevoegt aan mijn progressive enhancement.
+
+## File API
+### How It Works
+De File API is een API waarbij je bestanden kan uploaden in bijvoorbeeld een formulier. De basis is vrij simpel maar met andere API zoals een "drag-and-drop" systeem of de FileReader API kan je er heel veel mee. Het begint als volgt:
+`                <input type="file" />`
+
+Daarnaast kan je nog de volgende attributen aangeven in het element:
+
+`multiple` = dit attribuut heeft geen value nodig. Hiermee sta je de gebruiker toe om meerdere bestanden te selecteren.
+
+`accept` = zorgt ervoor dat een gebruiker alleen een bepaalde aantal bestanden kan selecteren. Dit kan in bestand categorieën zijn of specifieke bestandstypes (bijv. de values `.pdf` `image/*`. Hierbij geeft `/*` dat alle soorten afbeeldbestanden toegelaten wordt).
+
+De File API maakt dan je bestand een object dat de volgende informatie bevat:
+
+Name = de bestandsnaam, als string
+
+Size = de bestandsgrootte, als bytes
+
+Type = het bestandstype, als string of als `""` als het type onbekend is
+
+Ook kan je via JavaScript specifieke bestanden selecteren die de gebruiker heeft ingevoerd. Dit doe je met `.files[]` waarbij je tussen de [] haakjes een waarde geeft (0 is het eerste bestand, 1 het tweede, enz.)
+
+### My Implementation
+Dit is het stukje code die wordt gebruikt met de File API:
+```
+                <input id="insert-input" class="hidden" type="file" accept="image/*" />
+                <label for="insert-input">Upload photo</label>
+``` 
+Ik heb een `class="hidden"` gedaan om te zorgen dat ik meer vrijheid heb in mijn styling. Door de input veld weg te halen en de label te verbinden aan mijn input kan de gebruiker op de label klikken om hetzelfde te doen als de gebruiker op input zou klikken op de pagina.
+
+Als ik geen label zou willen gebruiken zou ik dit ook kunnen regelen via JavaScript door een eventlistener aan te maken (met een klik voor de knop die de gebruiker op wilt klikken) en daarna in de eventlistener het volgende te zetten `document.getElementById("insert-input").click()`.
+
+## FileReader API
+### How It Works
+De FileReader API is een object dat de bestanden "leest" die de File API oppakt. FileReader leest de inhoud van je bestand en met deze informatie kan je er allerlei dingen mee. Wat de FileReader alleen niet leest is het pad waar je bestand vandaan komt, hiervoor kan je dan de File System Access API gebruiken.
+
+Door `new FileReader()` te gebruiken binnen je functie maak je een FileReader aan. Deze gaat dan gelijk proberen het bestand dat ingevoerd is proberen te lezen (je moet dus zorgen in je code dat de FileReader alleen wordt aangeroepen wanneer er een bestand ingevoerd is, anders leest de FileReader niks en krijg je een error).
+
+Terwijl dit gebeurt kan je de volgende dingen allemaal gebruiken:
+`error` = als er een error gebeurt tijdens
+
+`readyState` = de huidige status van de FileReader (EMPTY = geen data geladen, LOADING = data worden geladen, DONE = data is geladen)
+
+`result` = het resultaat van de geladen data
+
+`abort()` = stopt het leesproces van de FileReader
+
+`readAsArrayBuffer` = leest het bestand als een binair array (oftewel cijfers)
+
+`readAsDataURL` = leest het bestand als een link
+
+`readAsDataText` = leest het bestand als een string tekst (oftewel de tekst in een .txt bestand)
+
+`onerror`= wanneer de FileReader een error heeft
+
+`onprogress`= wanneer de FileReader een bestand aan het lezen is
+
+`onloadend` = wanneer de FileReader klaar is met lezen en het is goed gegaan
+
+`onload` = wanneer de FileReader klaar is met lezen en het maakt niet uit of het goed of slecht is gegaan
+
+`onabort` = wanneer de FileReaders leesproces is gestopt met `abort()`
+
+### My Implementation
+Met de FileReader wou ik een soort preview laten zien van de foto die de gebruiker gaat uploaden naar de database (in dit geval is het niet verbonden met de database en is het dus gefaket).
+
+HTML
+```
+            <div>
+                <input id="insert-input" class="hidden" type="file" accept="image/*" />
+                <img
+                    id="output"
+                    class="hidden"
+                    alt="A preview of the image you have uploaded"
+                />
+                <label id="upload-photo" for="insert-input">Upload photo</label>
+                <p id="confirm-photo" class="hidden">Select photo</p>
+            </div>
+```
+
+De `<p>` element gaan we later in onze JavaScript laten zien. Met JavaScript heb ik het zo gemaakt dat wanneer de gebruiker een plaatje selecteer (en dus de FileReader het bestand aan het lezen is), dan verdwijnt de label en verschijnt `<p>`. Ook heb ik nog wat gebruiksvriendelijkheid toegepast (zoals een foto laten zien in de fles als een foto is geüploade en de optie geven om een nieuwe foto te "uploaden").
+
+JavaScript
+```
+// FileReader API
+if (photoInput != null) {
+    photoInput.addEventListener("change", (e) => {
+        let reader = new FileReader();
+
+        reader.onload = () => {
+            document.getElementById("output").src = reader.result;
+        };
+
+        reader.readAsDataURL(e.target.files[0]);
+
+        // output is hidden so that the border style only shows when an image is uploaded
+        document.getElementById("output").classList.remove("hidden");
+
+        // show a different button to fake a confirm button
+        document.getElementById("upload-photo").classList.add("hidden");
+        document.getElementById("confirm-photo").classList.remove("hidden");
+    });
+}
+
+// Add photo to bottle
+if (document.getElementById("confirm-photo") != null) {
+    document.getElementById("confirm-photo").addEventListener("click", () => {
+        document.getElementById("bottle").src =
+            "static/img/bottle-letter-photo-open.svg"; // add a polaroid photo into the bottle when a photo is selected
+
+        photoPopup.classList.add("hidden"); // hide the select photo pop-up
+
+        //make it so that when the user clicks on the pop-up again, they can upload a different photo
+        document.getElementById("upload-photo").classList.remove("hidden");
+        document.getElementById("confirm-photo").classList.add("hidden");
+    });
+}
+```
+
+## Consistency with CSS
+De eenheid die ik vooral gebruik bij mijn CSS is `em`. Deze eenheid is heel handig voor responsiveness van de app (het is niet per se een focus, maar wel altijd mooi meegenomen).
+
+Wel is er in mijn code te zijn dat ik nog twee eenheden toepas: `px` en `%`. Hierbij mijn beredenering daarachter:
+
+`em` = de standaard eenheid dat wordt gebruikt, als andere eenheid niet per se nodig zijn dan wordt deze toegepast.
+
+`px` = wordt gebruikt wanneer em niet op fijne getallen uitkomt (wanneer `px` dus niet makkelijk te delen is door 16). In praktijk wordt dit eigenlijk alleen toegepast bij de attributen `border`, `border-radius`,  `outline`, en `box-shadow`. Dit komt omdat deze waardes altijd vrij klein zijn (3px, 5px, etc.). Ook zijn dit allemaal attributen die te maken heeft met de uitlijning van een element, deze waardes moeten altijd eigenlijk hetzelfde blijven (terwijl `em` op sommige manieren nog best wel mee schaalt met het scherm).
+
+`%` = wordt gebruikt voor positionering en breedte vergeleken met het browser scherm. Hierdoor bewegen element relatiever dan `em` en werkt dus in sommige gevallen beter voor responsiveness. In praktijk wordt dit voor toegepast voor `width`, `top, right, bottom, left`, en heel af toe `padding`.
