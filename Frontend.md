@@ -188,6 +188,7 @@ De volgende API’s heb ik naar gekeken:
 > Met Drag and Drop kan je een element binnen een element slepen naar een ander element (bijv. één plaatje verplaatsen naar een andere container element). Deze Web API voegt echt een functionaliteit toe aan het product, alleen past het niet totaal bij het concept. In principe kan het gebruikt worden om draft containers heen en weer te slepen, maar dat is niet per se nodig voor de gebruiker.
 - FileReader
 > De FileReader API maakt gebruikt van de File API. Deze combinatie zorgt ervoor dat de gebruiker bestanden kan uploaden naar de app en met FileReader leest de Web API dan deze bestanden (hiermee kan je dan weer verschillende dingen doen). Deze API past bij het concept aangezien er een knop is in de app die precies deze API’s nodig heeft.
+
 Zoals het eigenlijk al te lezen is in de uitleg, heb ik besloten met de **FileReader API** te gaan werken. Vooral omdat de FileReader API **progressively enhanced** is. Aangezien de API los werkt van de File API (en deze API werkzaam is met alleen HTML), kan de gebruiker alsnog afbeeldingen uploaden zelfs als CSS en JavaScript niet werkende is. Met deze API krijg ik dus niet alleen een API die echt past bij het concept, maar ook nog eens meer toevoegt aan mijn progressive enhancement.
 
 ## File API
