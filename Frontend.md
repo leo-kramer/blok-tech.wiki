@@ -309,6 +309,17 @@ if (document.getElementById("confirm-photo") != null) {
 }
 ```
 
+#### Is It Progressively Enhanced?
+Op dit moment is dit component niet progressively enhanced. Dat komt omdat alle pop-ups tevoorschijn komen met JavaScript, zodra dat uit staat is het uploaden van een foto dus niet meer mogelijk.
+
+Dit is wel op te lossen. De pagina ziet er namelijk zo uit:
+
+<img src="img/BottlePage.png" width="200px" alt="Een screenshot van de bottle editor pagina">
+
+Als je op de camera knop klikt dan krijg je de pop-up te zien of de gebruiker een foto wilt uploaden. Dit is gedaan voor de gebruiksvriendelijkheid: soms kan een gebruiker op de knop klikken om te kijken wat het doet of om nog na te denken of ze een foto willen uploaden. De pop-up geeft hun wat extra ademruimte hierin.
+
+Maar in principe voor progressive enhanced hoef je de pop-up helemaal niet te zien. Je kan de camera knop zelf `input=file` geven om te zorgen dat de gebruiker een foto kan uploaden zonder JavaScript (of CSS eigenlijk).
+
 ## Consistency with CSS
 De eenheid die ik vooral gebruik bij mijn CSS is `em`. Deze eenheid is heel handig voor responsiveness van de app (het is niet per se een focus, maar wel altijd mooi meegenomen).
 
